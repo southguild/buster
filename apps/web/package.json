@@ -128,7 +128,7 @@
     "js-cookie": "^3.0.5",
     "js-yaml": "^4.1.0",
     "jwt-decode": "^4.0.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.17.23",
     "lowlight": "^3.3.0",
     "monaco-editor": "^0.52.2",
     "monaco-sql-languages": "^0.15.1",
